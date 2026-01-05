@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "476241000392",
+    "project_id": "ajarprompt",
+    "storage_bucket": "ajarprompt.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:476241000392:android:f3885d091d539c14e4f2fd",
+        "android_client_info": {
+          "package_name": "com.example.ajarprompt"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJtC5Kp8cQceLw-SteCvekjQPhXT0BiKk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
